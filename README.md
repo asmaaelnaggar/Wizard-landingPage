@@ -3,6 +3,8 @@
 A simple and clean landing page built using **HTML5** and **CSS3**.
 This project was created as a practical project to practice building web page layouts, styling, and organizing frontend code.
 
+## Deployment 
+https://wizard-landing-page-two.vercel.app/
 ## 🚀 Technologies Used
 
 * HTML5
